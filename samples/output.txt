@@ -1,0 +1,7 @@
+# Technical Document Example
+
+1. Overview
+This document contains extra spaces.
+
+2. Usage
+Run the formatter with input and output file paths.
