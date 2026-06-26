@@ -28,3 +28,14 @@ I used Codex because it can inspect the local Windows environment, run Git comma
 
 The first version can read a text file, clean line-level redundant spaces, remove repeated blank lines, and write the formatted result to a new file.
 
+### Record 3
+
+- Tool: Codex
+- Input requirement: Complete assessment checkpoint 2 by creating a `feature` branch, adding advanced custom functions, improving the system menu, and recording the Git process.
+- AI generated result: The C++ program was upgraded from a simple command-line formatter to an interactive menu system. New functions include word counting, custom body font name, body size, fixed line spacing, heading prefix settings, save confirmation, unsupported file type checks, invalid menu option handling, and invalid parameter handling.
+- My optimization: Kept command-line mode for automatic testing while adding menu mode for the assessment demonstration. The advanced settings are written into the output as a plain text format header, which is easier to verify in screenshots.
+
+## Checkpoint 2 Summary
+
+The `feature` branch adds advanced document statistics, configurable format options, a complete menu flow, and stronger error handling. After testing, the branch is merged back into `master`.
+

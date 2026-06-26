@@ -1,0 +1,12 @@
+[Format]
+Body font: SimSun
+Body size: 12
+Fixed line spacing: 18 pt
+
+# Advanced Test
+
+## 1. Title Formatting
+This project supports custom options.
+
+## 2. Statistics
+The tool can count words and save formatted text.
